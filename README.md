@@ -68,6 +68,7 @@
 - **[CryptoCompare Mining Calculator](https://www.cryptocompare.com/mining/calculator/)** - A comprehensive mining profitability calculator.
 - **[NiceHash Profitability Calculator](https://www.nicehash.com/profitability-calculator)** - Calculates the potential earnings from mining using NiceHash.
 - **[ASIC Miner Value](https://www.asicminervalue.com/)** - Provides detailed profitability data for various ASIC miners.
+- **[XMRList Monero Mining Calculator](https://xmrlist.com/tools/mining-calculator)** - A Monero (XMR) profitability calculator using live network difficulty and price, with electricity cost, break-even and P2Pool stats.
 
 ## Monitoring and Management Tools
 
