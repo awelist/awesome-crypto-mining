@@ -69,6 +69,7 @@
 - **[NiceHash Profitability Calculator](https://www.nicehash.com/profitability-calculator)** - Calculates the potential earnings from mining using NiceHash.
 - **[ASIC Miner Value](https://www.asicminervalue.com/)** - Provides detailed profitability data for various ASIC miners.
 - **[GPU Mining Electricity Break-Even Calculator](https://vexioagency.github.io/pc-hosting-costs/mining-electricity/)** - Uses equal-length whole-PC energy readings, your mining payout and your electricity rate to calculate extra power costs and the break-even price per kWh.
+- **[StackingHash](https://stackinghash.com/)** - Compares ASIC miners on price, profit and payback, using daily prices from 20 stores and live network data for 10 coins at your own electricity price.
 
 ## Monitoring and Management Tools
 
