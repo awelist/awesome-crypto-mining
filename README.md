@@ -38,6 +38,7 @@
 - **[PhoenixMiner](https://phoenixminer.org/)** - An Ethereum and GPU mining software known for its speed and efficiency.
 - **[XMRig](https://github.com/xmrig/xmrig)** - A high-performance Monero (XMR) miner with support for CPU, NVIDIA, and AMD GPUs.
 - **[Kryptex](https://www.kryptex.org/)** - A mining software that pays users in Bitcoin for using their computer’s processing power.
+- **[SoloMiner](https://github.com/thesolominer/SoloMiner)** - An open-source Android app for solo Bitcoin mining over Stratum that checks each job pays the user's own address.
 
 ## Mining Hardware
 
