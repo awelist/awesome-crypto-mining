@@ -54,6 +54,7 @@
 - **[Antpool](https://www.antpool.com/)** - One of the largest mining pools operated by Bitmain, supporting Bitcoin and other cryptocurrencies.
 - **[2Miners](https://2miners.com/)** - A mining pool supporting a variety of cryptocurrencies with a user-friendly interface.
 - **[Ethermine](https://ethermine.org/)** - The largest Ethereum mining pool, known for its low fees and high payouts.
+- **[Rellik Pool](https://rellik.dev)** - Eastern US Neural Engine Byte (NEB) mining pool offering TLS stratum with PROP (1% fee) and PPS (3% fee).
 
 ## Cloud Mining
 
