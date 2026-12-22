@@ -86,6 +86,7 @@
 - **[Crypto Mining Academy](https://academy.binance.com/en/tag/crypto-mining)** - Educational articles and tutorials on cryptocurrency mining.
 - **[The Ultimate Guide to Crypto Mining](https://www.coindesk.com/learn/crypto-mining-guide)** - A comprehensive guide for beginners and advanced miners.
 - **[Bitcoin Mining Forum](https://bitcointalk.org/)** - A forum dedicated to discussions about Bitcoin mining.
+- **[Veinium Merge-Mining Guide](https://veinium.org/merge-mining/)** - Step-by-step guide to merge-mining a second coin (Veinium) with the hardware and hash rate you already use: address, pool password, payouts.
 
 ## Community and Forums
 
