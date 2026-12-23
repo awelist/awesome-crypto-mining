@@ -38,6 +38,7 @@
 - **[PhoenixMiner](https://phoenixminer.org/)** - An Ethereum and GPU mining software known for its speed and efficiency.
 - **[XMRig](https://github.com/xmrig/xmrig)** - A high-performance Monero (XMR) miner with support for CPU, NVIDIA, and AMD GPUs.
 - **[Kryptex](https://www.kryptex.org/)** - A mining software that pays users in Bitcoin for using their computer’s processing power.
+- **[RellikRig](https://rellik.dev)** - GPU and CPU miner for NEB (Neural Engine Byte), Pearl (PRL), and Pearl+NOCK merged mining (Linux beta) on Windows and Linux ([GitHub](https://github.com/RellikRig/RellikRig)).
 
 ## Mining Hardware
 
