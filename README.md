@@ -65,6 +65,7 @@
 ## Mining Calculators
 
 - **[ASIC Miner Value](https://www.asicminervalue.com/)** - Provides detailed profitability data for various ASIC miners.
+- **[AsicScout Mining Calculator](https://asicscout.com/calculator/)** - Estimates operating profit, payback and break-even electricity price for SHA-256 ASIC miners at your own power rate, using live network data.
 - **[CryptoCompare Mining Calculator](https://www.cryptocompare.com/mining/calculator/)** - A comprehensive mining profitability calculator.
 - **[GPU Mining Electricity Break-Even Calculator](https://vexioagency.github.io/pc-hosting-costs/mining-electricity/)** - Uses equal-length whole-PC energy readings, your mining payout and your electricity rate to calculate extra power costs and the break-even price per kWh.
 - **[NiceHash Profitability Calculator](https://www.nicehash.com/profitability-calculator)** - Calculates the potential earnings from mining using NiceHash.
