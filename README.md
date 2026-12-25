@@ -72,6 +72,7 @@
 - **[RentHash Hashpower Price Index](https://renthash.io/hashpower-price-index)** - Live median cost to rent hashrate per algorithm (SHA-256, Scrypt, RandomX, KawPow and more), with daily history, an open JSON feed and an [open-source CLI](https://github.com/RentHash/renthash-hashpower-index).
 - **[XMRList Monero Mining Calculator](https://xmrlist.com/tools/mining-calculator)** - A Monero (XMR) profitability calculator using live network difficulty and price, with electricity cost, break-even and P2Pool stats.
 - **[WhatToMine](https://whattomine.com/)** - A popular tool for calculating the profitability of various cryptocurrencies based on current hardware and market conditions.
+- **[Bitcoin Mining Profitability Calculator](https://bitcoincalculator.tools/calculators/mining-profitability?utm_source=awesome-crypto-mining&utm_medium=referral)** - Free Bitcoin mining profitability and ROI calculator with live BTC price, no signup.
 
 ## Monitoring and Management Tools
 
